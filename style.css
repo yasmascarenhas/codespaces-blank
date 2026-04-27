@@ -1,0 +1,90 @@
+/* Resertar a pagina */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Css uso por TAG */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f0ddfc;
+    color: #000000;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+th{
+    background-color: #4c1453;
+    color: white;
+}
+th,td{
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align:left;
+}
+
+/* Css uso por ID */
+#cabecalho {
+    background-color: #4c1453;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#tabela-clientes{
+    background-color: #97779b;
+    color:#000000;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 10px;
+}
+
+/* Css uso por classe */
+
+.secao {
+    background-color: rgb(207, 169, 216);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    padding: 20px;
+    border-radius: 20px;
+    width: 30%;
+    min-width: 200px;
+}
+
+.card strong {
+    display: block;
+    margin-top: 10px;
+    font-size: 28px;
+    color: #000000
+}
